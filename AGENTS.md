@@ -1,3 +1,5 @@
+> **Note:** Autonomous hunt documents live in `nss-autonomous/`. Read `nss-autonomous/AGENTS.md` and `nss-autonomous/docs/` first. See `PACKAGE_NOTE.md`.
+
 # AGENTS.md — Night Shift Security
 
 **For Hermes agents and coding agents working in this repository.**
